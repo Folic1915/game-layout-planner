@@ -40,6 +40,12 @@
     background: #fff; color: var(--text); cursor: pointer;
   }
   button:hover { background: #f0f3f6; }
+  .topbar .github-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 50%; flex: 0 0 auto;
+    color: var(--muted); text-decoration: none;
+  }
+  .topbar .github-btn:hover { color: var(--text); background: rgba(0,0,0,0.06); }
   button.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
   button.primary:hover { filter: brightness(0.95); }
   button.danger { color: var(--danger); }
